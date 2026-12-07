@@ -1,0 +1,160 @@
+Analysis
+```
+# Future of Software Engineering – Daily Assessment
+
+**Assessment date: 7 December 2026**
+
+This is a qualitative synthesis of current discourse, developer surveys, and hiring research. The labels describe perceived conditions rather than a representative global opinion poll. Surveys and employment reports generally cover preceding months, so this assessment does not imply that sentiment changed measurably today.
+
+### 1. Overall Sentiment
+
+**Dominant sentiment: fragmented and anxious, with cautious optimism about technical possibilities and weaker confidence about career security.**
+
+Software engineering continues to be regarded as a worthwhile profession, but confidence in its predictability is under pressure. Developers can simultaneously enjoy increasingly capable tools, value their careers, and worry about future employment. Broad survey evidence shows continued attachment to the profession even among respondents who consider their local job market unfavourable. Dissatisfaction with current conditions therefore should not be interpreted as a general rejection of software engineering as a career. [devecosystem.jetbrains.com](https://devecosystem.jetbrains.com/life-and-work?utm_source=chatgpt.com)
+
+The central tension is between **greater individual capability and uncertainty about the demand for that capability**. AI makes some engineers feel more effective and able to undertake work that previously required more time or assistance. At the same time, developers express concern that employers will translate productivity gains into higher expectations, fewer openings, or narrower opportunities for advancement. Positive attitudes toward AI tools coexist with employment anxiety in professional surveys. [Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/ai/data?utm_source=chatgpt.com)
+
+Replacement narratives have become more prominent, including among experienced users of coding agents. However, available longitudinal survey evidence does not establish full replacement as the dominant expectation. The prevailing position is better described as uncertainty about the profession’s future shape and staffing needs than agreement that it is approaching extinction. [The JetBrains Blog](https://blog.jetbrains.com/research/2026/10/dynamics-of-sentiment-and-attitudes-toward-ai-among-developers/?utm_source=chatgpt.com)
+
+### 2. AI Impact on Software Engineering
+
+#### Day-to-day work
+
+AI is increasingly perceived as part of ordinary development infrastructure. Commonly reported uses include producing implementations, explaining unfamiliar code, generating tests, debugging, refactoring, and answering technical questions. The discussion has expanded from assistance with individual lines of code to delegation of larger development tasks. Nevertheless, trust remains conditional: developers are considerably more comfortable relying on outputs they can verify than delegating important decisions without scrutiny. [Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/ai/data?utm_source=chatgpt.com)
+
+A recurring experience is that faster generation changes where effort is spent. Engineers may write less initial code while spending more time checking proposed changes, assessing their fit with an existing system, and correcting mistakes. Surveys report both faster delivery and persistent workflow friction, with greater responsibility for validating the quality and safety of generated work. **Feeling more productive does not necessarily mean having a lighter workload.** [atlassian.com](https://www.atlassian.com/teams/software-development/state-of-developer-experience-2026?utm_source=chatgpt.com)
+
+Reported gains are meaningful evidence of sentiment, but they do not establish a universal productivity multiplier or an equivalent reduction in staffing needs. Empirical research remains sensitive to task selection, developer experience, measurement methods, and rapidly changing tools. [METR](https://metr.org/blog/2026-02-24-uplift-update/?utm_source=chatgpt.com)
+
+#### Skill requirements
+
+The perceived skill profile is broadening. Employers and developers increasingly emphasise the ability to define a problem, understand a system, evaluate alternatives, debug failures, and assess generated code. AI proficiency is becoming an additional hiring signal alongside foundational programming knowledge. Familiarity with a tool alone offers limited evidence that someone can deliver reliable software. [CoderPad](https://coderpad.io/survey-reports/coderpad-state-of-tech-hiring-2026/?utm_source=chatgpt.com)
+
+In practical terms, the emerging expectation includes:
+
+- Translating ambiguous requirements into work that can be implemented and checked.
+- Providing agents with appropriate context, specifications, and constraints.
+- Understanding architecture, data flow, dependencies, and failure modes.
+- Evaluating correctness, security, performance, and maintainability.
+- Recognising when generated work requires revision or a different approach.
+
+Experienced developers are more likely to report giving agents structured guidance and verification mechanisms. This supports the perception that engineering knowledge remains valuable as more implementation is delegated. It also suggests that the job may demand broader responsibility from each person. [devecosystem.jetbrains.com](https://devecosystem.jetbrains.com/artificial-intelligence?utm_source=chatgpt.com)
+
+#### Entry-level versus senior roles
+
+For entry-level engineers, AI is perceived as both an accelerator and a complication. It can help with learning and implementation, but it can also reduce opportunities to acquire experience through the smaller tasks traditionally assigned to newcomers. Professional discussions increasingly question how engineers will develop independent judgment if they have fewer opportunities to work through problems themselves. [static.adaptavistassets.com](https://static.adaptavistassets.com/downloads/adaptavist_new_developer_realities_report.pdf?utm_source=chatgpt.com)
+
+Senior engineers are often perceived as better positioned because their work includes context, trade-offs, coordination, and responsibility for outcomes. Their roles are also changing: supervising more generated work can increase review demands and the breadth of systems they are expected to understand. Experience provides a relative advantage, while leaving uncertainty about future team sizes.
+
+#### Augmentation, partial erosion, and full replacement
+
+| Interpretation | Current perception | What it does—and does not—imply |
+|---|---|---|
+| **Productivity augmentation** | Widely accepted among developers using AI successfully. | Engineers can complete some work faster or attempt more ambitious work. This alone does not establish whether employers will hire more or fewer people. |
+| **Partial role erosion** | A credible concern with evidence beyond speculative commentary. | Some tasks and hiring needs can diminish while broader engineering work continues. Changes may appear through fewer openings before they appear as falling employment. |
+| **Full replacement** | A visible and growing minority expectation. | It concerns the disappearance of human developers as an occupational group, a much stronger claim than automating implementation. There is no broadly agreed timetable. |
+
+Research on enterprise coding-assistant adoption supports the possibility of reduced hiring concentrated in junior, coding-intensive roles, while finding no detectable corresponding first-year decline in total technical headcount in the studied firms. That distinction matters: **augmentation of existing employees and reduced demand for some new employees can occur together.** The research concerns an earlier adoption period and does not determine the eventual effects of current agents. [economics.mit.edu](https://economics.mit.edu/sites/default/files/2026-11/AILaborDemand_06Nov2026.pdf?utm_source=chatgpt.com)
+
+### 3. Job Opportunities
+
+**Perceived availability: difficult and selective, with evidence of an uneven recovery.**
+
+The employment picture supports more nuance than a uniform deterioration narrative. Recent U.S. posting data shows software-development demand improving compared with a year earlier, while remaining below earlier hiring benchmarks. Workers’ willingness to leave existing jobs remains subdued. Improving advertised demand can therefore coexist with cautious behaviour and discouraging job searches. [Indeed Hiring Lab](https://hiringlab.indeed.com/2026/11/12/2026-q3-us-tech-labor-market-update/?utm_source=chatgpt.com)
+
+| Career stage | Perceived availability | Main features |
+|---|---|---|
+| **Entry level** | Difficult; the weakest segment | Relatively few explicitly junior openings, substantial competition, and reliance on graduate programmes, internships, and employers willing to provide training. |
+| **Mid level** | Available but selective | Production experience matters. Candidates face expectations of independent delivery, broader technical judgment, and increasingly effective use of AI. |
+| **Senior and specialist** | Relatively resilient | Experienced engineers account for much of the observed recovery. Demand is stronger where technical depth is combined with responsibility for complex systems or emerging capabilities. |
+
+Direct employer-posting research supports the scarcity of explicitly junior roles and the prevalence of experience requirements. It also identifies graduate programmes as a meaningful route into the market. However, job titles imperfectly describe eligibility, and samples concentrated in larger technology employers should not be treated as a complete census of entry-level work. [Qarera](https://www.qarera.com/reports/junior-software-jobs-2026?utm_source=chatgpt.com)
+
+The recovery appears more favourable to experienced candidates and AI-related work. This helps explain why hiring headlines can improve without producing a comparable improvement in sentiment among graduates or people whose experience does not match current employer priorities. [Indeed Hiring Lab](https://hiringlab.indeed.com/2026/11/18/there-is-no-ai-jobpocalypse/?utm_source=chatgpt.com)
+
+#### Hiring demand and competition
+
+The broad direction is **selective improvement rather than an easy hiring market**. Employers can increase recruitment while remaining demanding about experience and role fit. Seniority helps, but professional survey responses show that experienced developers also find the market challenging. [Indeed Hiring Lab](https://hiringlab.indeed.com/2026/11/12/2026-q3-us-tech-labor-market-update/?utm_source=chatgpt.com)
+
+AI and machine-learning demand is growing more strongly than broader technology demand in recent U.S. posting data. Opportunities also extend across consulting, insurance, enterprise systems, and other sectors that employ technical staff. Consequently, sentiment varies with the kinds of employers and roles a person encounters. [dice.com](https://www.dice.com/hiring/recruitment/reports/dice-tech-job-report?utm_source=chatgpt.com)
+
+Confidence in the recent recovery is strongest for the U.S. datasets supporting it. International surveys show considerable geographic variation, so neither U.S. improvement nor pessimism in English-language online communities should be applied uniformly worldwide.
+
+Finally, AI contributes to changes in hiring, but it does not explain every weak employment indicator. Research must separate its effects from earlier hiring cycles and other changes in firms. Job postings, completed hires, layoffs, and total employment are different measures; none should be substituted for another without qualification. [economics.mit.edu](https://economics.mit.edu/sites/default/files/2026-11/AILaborDemand_06Nov2026.pdf?utm_source=chatgpt.com)
+
+### 4. Software Engineer Happiness & Well-Being
+
+**Average perceived happiness: mixed but subdued.**
+
+**Morale direction: modestly declining over the latest broad annual satisfaction comparison, with moderate confidence.** There is insufficient evidence to describe a meaningful daily or weekly change.
+
+The latest broad developer satisfaction survey reports fewer happy respondents and more unhappy respondents than the preceding year, with a large group between those categories. Recurring difficulties include unclear priorities, inefficient processes, insufficient resources, burnout, and economic uncertainty. These findings support an assessment of strained morale, while also showing that workplace dissatisfaction cannot be attributed entirely to AI. [Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/work?utm_source=chatgpt.com)
+
+#### Job-security anxiety
+
+Concern extends beyond immediate dismissal. It includes uncertainty about future openings, progression, the durability of skills, and the ability to find another comparable role. AI-related anxiety can therefore affect people whose current employment is stable. Some surveys also report pressure to demonstrate AI adoption, creating an additional concern about whether employees are being assessed on useful outcomes or visible tool usage. [static.adaptavistassets.com](https://static.adaptavistassets.com/downloads/adaptavist_new_developer_realities_report.pdf?utm_source=chatgpt.com)
+
+#### Compensation versus stress
+
+Compensation remains part of the profession’s appeal, but financial reward and satisfaction need to be assessed separately. A well-paid engineer can feel intellectually engaged while also feeling overextended or reluctant to risk a job change. Conversely, dissatisfaction with working conditions does not necessarily mean that the person regards their career choice as a mistake.
+
+The relevant distinction is between the attractiveness of a role’s rewards and the effort, uncertainty, and responsibility required to retain them. There is no defensible single compensation-versus-stress balance for the whole profession.
+
+#### Work-life balance
+
+AI has mixed perceived effects. Some developers report producing more without working longer hours; others find that verification work and existing organisational bottlenecks absorb part of the benefit. Faster implementation has not consistently translated into less friction across the working day. [atlassian.com](https://www.atlassian.com/teams/software-development/state-of-developer-experience-2026?utm_source=chatgpt.com)
+
+There is also meaningful positive evidence. Surveys specifically sampling engineers who use agents report substantial optimism and, for many respondents, lower stress. Those findings demonstrate that deteriorating well-being is not universal, although such samples cannot represent all developers or people struggling to enter the profession. [Temporal](https://temporal.io/reports/state-of-development-2026?utm_source=chatgpt.com)
+
+#### Intellectual fulfilment and career identity
+
+AI can make work more satisfying by removing repetition, accelerating learning, and enabling a person to explore more possibilities. It can also reduce the time spent on hands-on problem-solving that some engineers find most rewarding. The shift toward reviewing, directing, and integrating work therefore produces different reactions depending on what someone values about engineering. [devecosystem.jetbrains.com](https://devecosystem.jetbrains.com/artificial-intelligence?utm_source=chatgpt.com)
+
+The overall interpretation is **strain alongside continued professional attachment**. A decline in current job satisfaction can coexist with a strong belief that software engineering remains worthwhile. Annual survey comparisons are useful directional evidence, but changing samples and survey methods limit how precisely that change can be generalised. [devecosystem.jetbrains.com](https://devecosystem.jetbrains.com/life-and-work?utm_source=chatgpt.com)
+
+### 5. Replacement Outlook
+
+The strongest supported synthesis of current sentiment is **substantial transformation with continued human engineering work, accompanied by a serious possibility of contraction in particular roles or teams**. This is an interpretation of the available evidence, not a measured consensus about a single future outcome.
+
+#### Could the profession radically shrink?
+
+**Public perception: a credible possibility, with considerable disagreement about scale.**
+
+The concern is that organisations may need fewer engineers for a given amount of software work as implementation becomes easier to delegate. Reduced entry-level recruitment is one possible expression of that change. However, the eventual employment effect also depends on whether lower development costs lead organisations to build more software, undertake previously uneconomic projects, or expand maintenance and integration work.
+
+These mechanisms can operate simultaneously. Fewer people needed per project does not establish fewer engineers across the entire economy, while growing software demand does not guarantee that it will absorb everyone affected by automation.
+
+#### Could it transform but persist?
+
+**Public perception: the outlook most consistent with current workflows and surveyed expectations.**
+
+Over the next several years, engineers commonly expect to spend less time writing code manually. There is less agreement about exactly what will replace that time. Expected areas of attention include reviewing outputs, understanding business problems, designing systems, managing agents, security, and operating AI-enabled software.
+
+A recent survey of experienced professionals involved in AI engineering supports this distinction: less manual coding attracts clearer agreement than any particular replacement activity. Its specialised sample limits generalisation, but it illustrates that expectations of transformation are more developed than expectations of a settled future role. [telerik.com](https://www.telerik.com/docs/default-source/documents/state-of-ai-engineering-in-2026.pdf?utm_source=chatgpt.com)
+
+**Persistence and contraction are compatible.** A profession can remain essential while employing fewer people in some settings, demanding broader skills, or providing a more difficult route for newcomers.
+
+#### Could it cease to exist?
+
+**Public perception: increasingly discussed, but still a minority expectation in available longitudinal survey evidence.**
+
+Full replacement concern is not confined to people unfamiliar with AI. Some heavy users of coding agents are more receptive to that possibility than infrequent users. Nevertheless, increased concern does not establish agreement about inevitability or timing. [The JetBrains Blog](https://blog.jetbrains.com/research/2026/10/dynamics-of-sentiment-and-attitudes-toward-ai-among-developers/?utm_source=chatgpt.com)
+
+The time horizons should be distinguished:
+
+| Horizon | Best-supported reading of current perceptions |
+|---|---|
+| **Short term: roughly the next one to two years** | Continued task automation, altered hiring criteria, and pressure on some roles are more concrete concerns than the disappearance of the profession. |
+| **Medium term: roughly the next three to five years** | Larger changes to team composition and the balance between implementation and oversight are widely contemplated. The net employment outcome remains disputed. |
+| **Longer term** | Views diverge sharply. There is no well-supported common timetable for either complete replacement or a stable endpoint to transformation. |
+
+These horizons organise the discussion; they are not deadlines derived from predictive models. Present-day limits do not demonstrate permanent protection, and present-day capability gains do not demonstrate eventual occupational extinction.
+
+### 6. Summary
+
+Software engineering is currently viewed as a viable but less predictable career, with sentiment divided between technical optimism and employment anxiety. AI is widely perceived as useful, while also changing the value of particular tasks and raising expectations of individual output. Job opportunities remain uneven: entry-level candidates face the greatest difficulty, while experienced engineers and specialists have benefited more from the emerging hiring recovery. [Qarera](https://www.qarera.com/reports/junior-software-jobs-2026?utm_source=chatgpt.com) Morale appears somewhat weaker over the latest annual survey period, although many developers remain committed to the profession and some report better working lives with AI. The strongest supported outlook is substantial transformation, potentially accompanied by fewer people in particular roles or teams. Complete disappearance remains a growing minority expectation with no agreed timetable, leaving the long-term balance between displacement and new demand unresolved. [Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/work?utm_source=chatgpt.com)
+```
+Score
+```
+62
+```
